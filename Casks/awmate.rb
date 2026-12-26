@@ -1,9 +1,9 @@
 cask "awmate" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.5.4"
-  sha256 arm:   "ab60fbd8068309eacb8f0ff41225cf0e3858308845c67430b2055aa4f5b89795",
-         intel: "a621d4f7cb672cb621d926913a6563ba0d29464f738da0b8436eaf1138a4ff39"
+  version "2.5.5"
+  sha256 arm:   "853b74bfabbefde1cb42095c45f78aa52ecad358b9e06e560b3da508f22723e6",
+         intel: "a2b2400ceb43a6554f2e2db6eff9c480393947d06f0973796d3cca8f257eaa1f"
 
   url "https://github.com/devnxtgensec/awmate/releases/download/v#{version}/awmate-desktop-mac-#{arch}.zip"
   name "AWMate"
@@ -12,7 +12,7 @@ cask "awmate" do
 
   livecheck do
     url "https://github.com/devnxtgensec/awmate/releases/latest"
-    regex(%r{/v?(d+(?:.d+)+)/}i)
+    regex(%r{/v?(\d+(?:\.\d+)+)/}i)
   end
 
   app "AWMate.app"
