@@ -1,11 +1,11 @@
 cask "awmate" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.5.8"
-  sha256 arm:   "a78251ff6f2d670b493115d27c290f26ea72d8c25a450f18f00c1a2eb9721c57",
-         intel: "390961f6ba1b2a91f17f6ddb0da98f8ce61fe32df0499a548e6b8fe784f35bd9"
+  version "2.5.9"
+  sha256 arm:   "e407c3e1b33274125647364c1a41ce10fcca0f3fddd88fcc84658c430f924968",
+         intel: "41a5e3f6b7ff7881a987ccccce64a6447145469d4169bc724e896e90bbba3a2c"
 
-  url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.8/awmate-desktop-mac-#{arch}.zip"
+  url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.9/awmate-desktop-mac-#{arch}.zip"
   name "AWMate"
   desc "Assistive Workmate - the AI coding agent desktop app"
   homepage "https://awmate.nxtgensec.org"
