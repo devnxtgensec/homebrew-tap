@@ -1,26 +1,26 @@
 class Awmate < Formula
   desc "AWMate (Assistive Workmate) - the coding agent CLI"
   homepage "https://awmate.nxtgensec.org"
-  version "2.5.8"
+  version "2.5.9"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.8/awmate-cli-darwin-arm64"
-      sha256 "f6b26ac99a8a7f2ec3418d5bf83490d604b2779003aae4d857e454cbcde388d1"
+      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.9/awmate-cli-darwin-arm64"
+      sha256 "574dea209dacc0103d449e7e05ae173fbb2814d9e9c2f50ee34a0549b391fb8f"
     else
-      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.8/awmate-cli-darwin-x64"
-      sha256 "6d5d84fc15762f15dfbf0d1e22ffa32ebd55f44c6bd2510c873694002e5988de"
+      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.9/awmate-cli-darwin-x64"
+      sha256 "616d83cc28bc07fa80e254e2708ffe56f4a09ca6cc18e3b5a5eb11501950f840"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.8/awmate-cli-linux-arm64"
-      sha256 "7672958f14b55681dccd44d7cad99a904da5a56bf3da6ff46cefa160f5b995d8"
+      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.9/awmate-cli-linux-arm64"
+      sha256 "86ee23298ec0f0b5c8a3c25d903c0dc2fdb204711f82683875cb86ad65f0306f"
     else
-      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.8/awmate-cli-linux-x64"
-      sha256 "9abde5d43493427630d37a6f43f10195a251d2c7ecada4e6c01c844bac33f4de"
+      url "https://github.com/devnxtgensec/awmate/releases/download/v2.5.9/awmate-cli-linux-x64"
+      sha256 "8e4590674abe0f38579c756e16cdfe2f7f492caa635d065cc6840ded75e1124e"
     end
   end
 
